@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Michael Lorena | Front-End & Automação</title>
+
+<meta name="description" content="Portfólio de Michael Lorena, desenvolvedor front-end, automação, chatbots e agentes de IA com n8n e Fiquon.">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#050816;
+  color:#e5e7eb;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(5,8,22,.85);
+  backdrop-filter: blur(10px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+
+nav a{
+  color:#e5e7eb;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* HERO */
+header{
+  height:100vh;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,.6), rgba(15, 29, 77, 0.281)),
+    url("fotis-fotopoulos-6sAl6aQ4OWI-unsplash.jpg") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding:120px 60px;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+  gap:40px;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  font-size:1.2rem;
+  opacity:.9;
+}
+
+.hero-photo img{
+  width:240px;
+  height:240px;
+  border-radius:50%;
+  border:4px solid #38bdf8;
+  box-shadow:0 0 40px #38bdf8;
+}
+
+/* SECTIONS */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 40px;
+}
+
+h2{
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+.card{
+  background:rgba(255,255,255,.03);
+  border:1px solid #1e293b;
+  border-radius:16px;
+  padding:25px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 40px rgba(56,189,248,.15);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* SOCIAL */
+.social{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:60px 0;
+}
+
+.social a{
+  padding:14px 28px;
+  border-radius:30px;
+  color:#fff;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.whatsapp{background:#25D366;}
+.facebook{background:#1877F2;}
+.instagram{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:.6;
+}
+
+/* REVEAL */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:.8s;
+}
+
+.reveal.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* AGENTE PEQUENO */
+.agent-widget{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  width:220px;
+  background:#020617;
+  border:1px solid rgba(56,189,248,.4);
+  border-radius:16px;
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+  z-index:999;
+  overflow:hidden;
+  animation:float 3s ease-in-out infinite;
+}
+
+.agent-header{
+  background:rgba(56,189,248,.15);
+  padding:10px;
+  text-align:center;
+  font-weight:bold;
+  color:#7dd3fc;
+}
+
+.agent-body{
+  padding:14px;
+  font-size:13px;
+  text-align:center;
+  opacity:.9;
+}
+
+.agent-action{
+  display:block;
+  margin:10px;
+  padding:10px;
+  border-radius:30px;
+  background:#22c55e;
+  color:#fff;
+  font-weight:bold;
+  text-decoration:none;
+  text-align:center;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+
+@media(max-width:900px){
+  .hero{flex-direction:column-reverse;text-align:center;}
+  .grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<strong>Michael Lorena</strong>
+<ul>
+  <li><a href="#sobre">Sobre</a></li>
+  <li><a href="#habilidades">Habilidades</a></li>
+  <li><a href="#projetos">Projetos</a></li>
+</ul>
+</nav>
+
+<header>
+<div class="hero">
+  <div>
+    <h1>Michael <span>Lorena</span></h1>
+    <p>Front-End • Automação • Chatbots • IA</p>
+  </div>
+  <div class="hero-photo">
+    <img src="WhatsApp Image 2026-01-08 at 00.27.32.jpeg">
+  </div>
+</div>
+</header>
+
+<section id="sobre" class="reveal">
+<h2>👤 Sobre mim</h2>
+<div class="card">
+Desenvolvedor Front-End especializado em automação, chatbots e agentes de IA usando n8n e integrações inteligentes.
+</div>
+</section>
+
+<section id="habilidades" class="reveal">
+<h2>💻 Habilidades</h2>
+<div class="card">
+<ul>
+<li>HTML, CSS, JavaScript</li>
+<li>Chatbots e Agentes de IA</li>
+<li>Automação com n8n</li>
+<li>Integrações via API</li>
+</ul>
+</div>
+</section>
+
+<section id="projetos" class="reveal">
+<h2>🛠️ Projetos</h2>
+<div class="grid">
+  <div class="card">Agentes IA para WhatsApp</div>
+  <div class="card">Automação de Processos</div>
+</div>
+</section>
+
+<div class="social reveal">
+<a class="whatsapp" href="https://wa.me/5511935004771" target="_blank">WhatsApp</a>
+<a class="facebook" href="https://www.facebook.com/nlmichaellorena" target="_blank">Facebook</a>
+<a class="instagram" href="https://www.instagram.com/mclovinmaycon" target="_blank">Instagram</a>
+</div>
+
+<footer>
+© 2026 • Michael Lorena
+</footer>
+
+<!-- AGENTE (NÚMERO DIFERENTE) -->
+<div class="agent-widget">
+<div class="agent-header">🤖 Agente IA</div>
+<div class="agent-body">
+Atendimento automático inteligente via WhatsApp
+</div>
+<a class="agent-action" href="https://wa.me/5511924247109" target="_blank">
+Conversar
+</a>
+</div>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+},{threshold:0.15});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
